@@ -3,7 +3,7 @@
 My research blog: papers explained simply, for others and for future me.
 
 **Live:** https://yaraayman20.github.io/blog/
-**Linked from:** my homepage (https://yaraayman20.github.io/Yara/) → "My Blogs"
+**Linked from:** my GitHub profile README (repo `YaraAyman20/YaraAyman20`) → "My blogs". Not linked from my personal homepage.
 
 It's a plain Jekyll site. GitHub Pages builds it automatically on every push to `main`, so there are no build steps to run on GitHub.
 

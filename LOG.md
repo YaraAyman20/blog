@@ -16,3 +16,8 @@ A dated record of changes to the blog: what changed, why, and how it was checked
 - **What:** the front page is now a simple list titled "My Blog". Posts are grouped by year; each row shows title · series · date, and clicking the title opens the post. The intro card and post cards were removed. The nav item "Posts" was renamed "Blog". Added a `series` field to the post front matter and to `TEMPLATE.md`.
 - **Why:** Yara wanted the blog front page to be a list of titles, like Baochun Li's blog (same layout, not the same design).
 - **Checked:** `jekyll build` with no errors; headless Chrome screenshot of the new list page.
+
+## 2026-11-30: link moved from homepage to GitHub profile
+
+- **What:** removed the "My Blogs" nav item from the personal homepage (`Yara` repo). Added a "🌸 My blogs" link to the GitHub profile README (`YaraAyman20/YaraAyman20`). The blog's back-link (header button, footer, About page) now points to github.com/YaraAyman20 instead of the homepage.
+- **Why:** Yara wants the blog kept separate from the personal homepage, with the entry point on the GitHub profile.
