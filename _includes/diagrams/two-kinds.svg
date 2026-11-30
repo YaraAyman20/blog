@@ -1,0 +1,48 @@
+<svg viewBox="0 0 740 310" role="img" aria-labelledby="tk-title tk-desc" xmlns="http://www.w3.org/2000/svg">
+  <title id="tk-title">Two kinds of self-improvement</title>
+  <desc id="tk-desc">Left: a locked improver edits the agent and gets scores back; only the agent changes. Right: the improver and agent are one editable program; the improver edits the agent and also edits itself.</desc>
+  <defs>
+    <marker id="ah-two-kinds" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" class="d-arrow-head"/>
+    </marker>
+  </defs>
+
+  <!-- Left: kind 1 -->
+  <text x="190" y="30" text-anchor="middle" class="d-title">Kind 1 · the agent gets better</text>
+  <rect x="40" y="58" width="300" height="64" rx="14" class="d-box-fixed"/>
+  <text x="190" y="86" text-anchor="middle" class="d-text">Improver 🔒</text>
+  <text x="190" y="108" text-anchor="middle" class="d-small">fixed procedure, never changes</text>
+
+  <path d="M130,124 L130,162" class="d-arrow" marker-end="url(#ah-two-kinds)"/>
+  <text x="140" y="149" class="d-small">edits</text>
+  <path d="M250,166 L250,128" class="d-arrow" marker-end="url(#ah-two-kinds)"/>
+  <text x="240" y="149" text-anchor="end" class="d-small">scores</text>
+
+  <rect x="40" y="168" width="300" height="64" rx="14" class="d-box"/>
+  <text x="190" y="196" text-anchor="middle" class="d-text">Agent 🌱</text>
+  <text x="190" y="218" text-anchor="middle" class="d-small">prompts · memory · skills · code</text>
+
+  <text x="190" y="268" text-anchor="middle" class="d-text">only the agent changes</text>
+  <text x="190" y="290" text-anchor="middle" class="d-small">gains are capped by how good the improver is</text>
+
+  <!-- divider -->
+  <line x1="375" y1="50" x2="375" y2="290" stroke="var(--pink)" stroke-width="2" stroke-dasharray="4 7" stroke-linecap="round"/>
+
+  <!-- Right: kind 2 -->
+  <text x="560" y="30" text-anchor="middle" class="d-title">Kind 2 · the improver gets better</text>
+  <rect x="410" y="58" width="300" height="164" rx="16" class="d-box-pink"/>
+  <text x="550" y="80" text-anchor="middle" class="d-small">one editable program</text>
+
+  <rect x="435" y="92" width="230" height="46" rx="12" class="d-box"/>
+  <text x="550" y="121" text-anchor="middle" class="d-text">Improver ✨</text>
+  <path d="M665,104 C722,94 722,138 669,128" class="d-arrow" marker-end="url(#ah-two-kinds)"/>
+
+  <path d="M550,140 L550,160" class="d-arrow" marker-end="url(#ah-two-kinds)"/>
+  <text x="560" y="155" class="d-small">edits</text>
+
+  <rect x="435" y="164" width="230" height="46" rx="12" class="d-box"/>
+  <text x="550" y="193" text-anchor="middle" class="d-text">Agent 🌱</text>
+
+  <text x="560" y="268" text-anchor="middle" class="d-text">the improver edits itself too ↻</text>
+  <text x="560" y="290" text-anchor="middle" class="d-small">better improver → better edits next round</text>
+</svg>

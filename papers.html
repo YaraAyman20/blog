@@ -1,0 +1,32 @@
+---
+layout: page
+title: Paper shelf
+permalink: /papers/
+intro: "Every paper I've written about, in one place. Each one links to the paper and to the posts where I explain it."
+---
+{% comment %}Papers come from _data/papers.yml (keep that file in date order). Topics are listed here in display order.{% endcomment %}
+{% assign topic_order = "Foundations|The agent gets better (fixed improver)|The improver gets better (self-referential)|Surveys" | split: "|" %}
+
+{% for topic in topic_order %}
+<h2 class="shelf-heading">{{ topic }}</h2>
+<ul class="shelf">
+  {% for pair in site.data.papers %}
+  {% assign key = pair[0] %}
+  {% assign p = pair[1] %}
+  {% if p.topic == topic %}
+  <li class="shelf-item" id="{{ key }}">
+    <div class="shelf-year">{{ p.year }}</div>
+    <div class="shelf-body">
+      <a class="shelf-title" href="{{ p.url }}" target="_blank" rel="noopener">{{ p.short }}</a>
+      <div class="shelf-full">{{ p.title }}</div>
+      <div class="shelf-meta">{{ p.authors }} · {{ p.venue }}</div>
+      <p class="shelf-one">{{ p.one_line }}</p>
+      {% assign found = "" %}
+      {% for post in site.posts %}{% if post.papers contains key %}{% capture found %}{{ found }}<a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% endcapture %}{% endif %}{% endfor %}
+      {% if found != "" %}<div class="shelf-posts">discussed in: {{ found }}</div>{% endif %}
+    </div>
+  </li>
+  {% endif %}
+  {% endfor %}
+</ul>
+{% endfor %}

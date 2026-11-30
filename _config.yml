@@ -1,0 +1,38 @@
+title: "Yara's Notebook"
+tagline: "papers & ideas, explained simply"
+description: "Yara's research notebook: papers on AI agents, written up simply so anyone (including future me) can follow."
+author: Yara Abouelenin
+lang: en-US
+
+# The blog lives at https://yaraayman20.github.io/blog/
+url: "https://yaraayman20.github.io"
+baseurl: "/blog"
+
+# Link back to the main homepage
+homepage_url: "https://yaraayman20.github.io/Yara/"
+
+permalink: /:year/:month/:day/:title/
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+  syntax_highlighter: rouge
+
+plugins:
+  - jekyll-seo-tag
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - README.md
+  - LOG.md
+  - TEMPLATE.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

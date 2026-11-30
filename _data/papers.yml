@@ -1,0 +1,123 @@
+# The paper shelf. One entry per paper, in date order.
+# Use the key (e.g. dgm) in a post's front matter:  papers: [dgm, hgm]
+# topic must match one of the headings in papers.html.
+
+godel-machine:
+  short: "Gödel Machine"
+  title: "Gödel Machines: Self-Referential Universal Problem Solvers Making Provably Optimal Self-Improvements"
+  authors: "Jürgen Schmidhuber"
+  year: 2003
+  venue: "arXiv 2003"
+  url: "https://arxiv.org/abs/cs/0309048"
+  topic: "Foundations"
+  one_line: "The original blueprint: a program that may rewrite any part of itself, including its own rewriting code, but only after proving the rewrite is an improvement."
+
+reflexion:
+  short: "Reflexion"
+  title: "Reflexion: Language Agents with Verbal Reinforcement Learning"
+  authors: "Shinn et al."
+  year: 2023
+  venue: "NeurIPS 2023"
+  url: "https://arxiv.org/abs/2303.11366"
+  topic: "The agent gets better (fixed improver)"
+  one_line: "After a failed try, the agent writes itself a short lesson and keeps it in memory for the next try. The lesson-writing step itself never changes."
+
+promptbreeder:
+  short: "Promptbreeder"
+  title: "Promptbreeder: Self-Referential Self-Improvement via Prompt Evolution"
+  authors: "Fernando et al. (Google DeepMind)"
+  year: 2023
+  venue: "ICML 2024"
+  url: "https://arxiv.org/abs/2309.16797"
+  topic: "The improver gets better (self-referential)"
+  one_line: "Evolves task prompts, and also evolves the 'mutation prompts' that rewrite those task prompts. A small, prompt-level version of improving the improver."
+
+stop:
+  short: "STOP"
+  title: "Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation"
+  authors: "Zelikman, Lorch, Mackey, Kalai"
+  year: 2023
+  venue: "COLM 2024"
+  url: "https://arxiv.org/abs/2310.02304"
+  topic: "The improver gets better (self-referential)"
+  one_line: "A small 'improver' program that uses an LLM to improve code is pointed at its own source code, so it improves the improver. The LLM's weights stay fixed."
+
+adas:
+  short: "ADAS"
+  title: "Automated Design of Agentic Systems"
+  authors: "Hu, Lu, Clune"
+  year: 2024
+  venue: "ICLR 2025"
+  url: "https://arxiv.org/abs/2408.08435"
+  topic: "The agent gets better (fixed improver)"
+  one_line: "A fixed 'meta agent' writes new agents as code and keeps an archive of good ones. The agents keep improving; the meta agent that designs them does not."
+
+godel-agent:
+  short: "Gödel Agent"
+  title: "Gödel Agent: A Self-Referential Agent Framework for Recursive Self-Improvement"
+  authors: "Yin et al."
+  year: 2024
+  venue: "arXiv 2024"
+  url: "https://arxiv.org/abs/2410.04444"
+  topic: "The improver gets better (self-referential)"
+  one_line: "An LLM agent that can read and patch its own running logic, including the logic it uses to decide how to patch itself."
+
+sica:
+  short: "SICA"
+  title: "A Self-Improving Coding Agent"
+  authors: "Robeyns, Szummer, Aitchison"
+  year: 2025
+  venue: "ICLR 2025 workshop"
+  url: "https://arxiv.org/abs/2504.15228"
+  topic: "The improver gets better (self-referential)"
+  one_line: "Removes the split between 'meta agent' and 'target agent': one coding agent edits its own codebase. Reports 17% → 53% on a subset of SWE-bench Verified."
+
+dgm:
+  short: "Darwin Gödel Machine (DGM)"
+  title: "Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents"
+  authors: "Zhang, Hu, Lu, Lange, Clune"
+  year: 2025
+  venue: "ICLR 2026"
+  url: "https://arxiv.org/abs/2505.22954"
+  topic: "The improver gets better (self-referential)"
+  one_line: "Swaps the Gödel Machine's proofs for testing on benchmarks, and keeps an archive of many agent versions. Coding agents improve their own code: SWE-bench 20% → 50%, Polyglot 14.2% → 30.7%."
+
+alphaevolve:
+  short: "AlphaEvolve"
+  title: "AlphaEvolve: A coding agent for scientific and algorithmic discovery"
+  authors: "Novikov et al. (Google DeepMind)"
+  year: 2025
+  venue: "arXiv 2025"
+  url: "https://arxiv.org/abs/2506.13131"
+  topic: "The agent gets better (fixed improver)"
+  one_line: "An evolutionary loop where LLMs propose code changes and automatic evaluators score them. Strong results on algorithms and maths, but the evolution loop itself is fixed."
+
+hgm:
+  short: "Huxley-Gödel Machine (HGM)"
+  title: "Huxley-Gödel Machine: Human-Level Coding Agent Development by an Approximation of the Optimal Self-Improving Machine"
+  authors: "Wang, Piękos, et al. (incl. Schmidhuber)"
+  year: 2025
+  venue: "ICLR 2026 (oral)"
+  url: "https://arxiv.org/abs/2510.21614"
+  topic: "The improver gets better (self-referential)"
+  one_line: "Notices that the best-scoring agent is not always the best parent. Picks which agent to grow by how well its descendants do (clade metaproductivity)."
+
+hyperagents:
+  short: "Hyperagents (DGM-H)"
+  title: "Hyperagents"
+  authors: "Zhang et al. (Meta)"
+  year: 2026
+  venue: "arXiv 2026"
+  url: "https://arxiv.org/abs/2603.19461"
+  topic: "The improver gets better (self-referential)"
+  one_line: "Puts the task agent and the meta agent into one editable program, so the improvement procedure itself can be rewritten. Takes DGM-style self-improvement beyond coding."
+
+survey-self-evolving:
+  short: "Survey of Self-Evolving Agents"
+  title: "A Survey of Self-Evolving Agents: What, When, How, and Where to Evolve on the Path to Artificial Super Intelligence"
+  authors: "Gao et al."
+  year: 2025
+  venue: "TMLR 2026"
+  url: "https://arxiv.org/abs/2507.21046"
+  topic: "Surveys"
+  one_line: "A map of the field, organised by what the agent changes, when it changes, and how."

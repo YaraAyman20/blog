@@ -1,0 +1,17 @@
+---
+layout: page
+title: Tags
+permalink: /tags/
+intro: "Posts grouped by topic."
+---
+{% assign all_tags = site.tags | sort %}
+{% for t in all_tags %}
+<section class="tag-section" id="{{ t[0] | slugify }}">
+  <h2><span class="tag">{{ t[0] }}</span> <small>{{ t[1].size }} post{% if t[1].size != 1 %}s{% endif %}</small></h2>
+  <ul class="simple-list">
+    {% for post in t[1] %}
+    <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <span class="muted">· {{ post.date | date: "%b %-d, %Y" }}</span></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}

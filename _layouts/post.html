@@ -1,0 +1,59 @@
+---
+layout: default
+---
+{% assign words = content | strip_html | number_of_words %}
+{% assign minutes = words | divided_by: 220 | plus: 1 %}
+<article class="post">
+  <header class="post-header">
+    {% if page.emoji %}<div class="post-emoji" aria-hidden="true">{{ page.emoji }}</div>{% endif %}
+    <h1 class="post-title">{{ page.title }}</h1>
+    {% if page.summary %}<p class="post-summary">{{ page.summary }}</p>{% endif %}
+    <div class="post-meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+      <span class="dot">·</span>
+      <span>{{ minutes }} min read</span>
+      {% if page.updated %}<span class="dot">·</span><span>updated {{ page.updated | date: "%b %-d, %Y" }}</span>{% endif %}
+    </div>
+    {% if page.tags.size > 0 %}
+    <div class="tag-list">
+      {% for tag in page.tags %}<a class="tag" href="{{ '/tags/' | relative_url }}#{{ tag | slugify }}">{{ tag }}</a>{% endfor %}
+    </div>
+    {% endif %}
+  </header>
+
+  <div class="post-layout">
+    <aside class="toc" aria-label="On this page">
+      <div class="toc-inner">
+        <p class="toc-title">on this page</p>
+        <ol id="toc-list"></ol>
+      </div>
+    </aside>
+
+    <div class="post-body">
+      {{ content }}
+
+      {% if page.papers %}
+      <section class="papers-box" id="papers-in-this-post">
+        <h2>📚 Papers in this post</h2>
+        <ul class="paper-mini-list">
+        {% for key in page.papers %}
+          {% assign p = site.data.papers[key] %}
+          {% if p %}
+          <li>
+            <a href="{{ p.url }}" target="_blank" rel="noopener"><strong>{{ p.short }}</strong></a>
+            <span class="paper-mini-meta">· {{ p.authors }} · {{ p.venue }}</span>
+            <div class="paper-mini-title">{{ p.title }}</div>
+          </li>
+          {% endif %}
+        {% endfor %}
+        </ul>
+      </section>
+      {% endif %}
+
+      <nav class="post-nav" aria-label="More posts">
+        {% if page.previous %}<a class="prev" href="{{ page.previous.url | relative_url }}"><span>← older</span>{{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
+        {% if page.next %}<a class="next" href="{{ page.next.url | relative_url }}"><span>newer →</span>{{ page.next.title }}</a>{% endif %}
+      </nav>
+    </div>
+  </div>
+</article>

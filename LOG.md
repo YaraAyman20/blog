@@ -1,0 +1,12 @@
+# Site log
+
+A dated record of changes to the blog: what changed, why, and how it was checked.
+
+## 2026-11-30: blog created
+
+- **What:** new Jekyll site in its own repo (`YaraAyman20/blog`), served by GitHub Pages at https://yaraayman20.github.io/blog/. Pages: Posts (with tag filter), Papers (shelf built from `_data/papers.yml`), Tags, About, RSS (`feed.xml`), 404.
+- **Theme:** rose pink `#e6b5c0` on cream, Fredoka (headings) + Nunito (body), dotted-paper background, automatic dark mode. Link text uses a darker rose (`#a3485f`) so it stays readable against the light background.
+- **Why a separate repo:** the homepage repo (`Yara`) uses the jekyll-theme-minimal layout. A separate repo keeps the blog's own look, and it still lives under the same domain.
+- **Homepage:** added a "My Blogs" item to the nav in `Yara/_layouts/default.html`, linking to the blog.
+- **First post:** "Self-evolving agents & RSI: who improves the improver?" covers the two kinds of self-improvement, the Gödel Machine, Promptbreeder, STOP, Gödel Agent, SICA, DGM, HGM, Hyperagents, plus kind-1 examples (Reflexion, ADAS, AlphaEvolve). DGM, HGM, Hyperagents and SICA numbers were checked against arXiv abstracts and listings on 2026-11-30.
+- **Checked:** `jekyll build` with no errors (local Jekyll 4.4.1; GitHub Pages uses 3.x, so no Sass and no extra plugins beyond jekyll-seo-tag). Took headless Chrome screenshots of home, post and papers pages.
