@@ -3,26 +3,21 @@ layout: default
 title: My Blog
 ---
 <section class="blog-head">
-  <h1>My Blog <span aria-hidden="true">🌷</span></h1>
-  <p>Papers and ideas on AI agents, explained simply.</p>
+  <h1>My Blog <span class="flower" aria-hidden="true">✿</span></h1>
+  <p>Papers &amp; ideas on AI agents, explained simply</p>
 </section>
 
-<div class="archive">
-  {% assign by_year = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
-  {% for year in by_year %}
-  <section class="archive-year">
-    <h2 class="year">{{ year.name }}</h2>
-    <ul class="archive-list">
-      {% for post in year.items %}
-      <li>
-        <a class="archive-row" href="{{ post.url | relative_url }}">
-          <span class="archive-title">{{ post.title }}</span>
-          <span class="archive-series">{{ post.series }}</span>
-          <time class="archive-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d" }}</time>
-        </a>
-      </li>
-      {% endfor %}
-    </ul>
-  </section>
+<ul class="entry-list">
+  {% for post in site.posts %}
+  <li class="entry">
+    <h2 class="entry-title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+    <div class="entry-meta">
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+      <span class="bullet" aria-hidden="true">•</span>
+      <span class="pill">{{ post.date | date: "%Y" }}</span>
+      {% for t in post.tags %}<a class="pill" href="{{ '/tags/' | relative_url }}#{{ t | slugify }}">{{ t }}</a>{% endfor %}
+    </div>
+    {% if post.summary %}<p class="entry-summary">{{ post.summary }}</p>{% endif %}
+  </li>
   {% endfor %}
-</div>
+</ul>

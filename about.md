@@ -14,4 +14,3 @@ Papers in this area move fast and use a lot of jargon. This notebook is how I ke
 
 Inspired by researchers who keep public reading notes. If you spot a mistake, please tell me: I'd rather fix it than keep it.
 
-[← back to my GitHub]({{ site.homepage_url }})

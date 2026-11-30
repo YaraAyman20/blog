@@ -36,8 +36,7 @@ Add an entry to `_data/papers.yml` (copy an existing one). Then list its key in 
 ```yaml
 papers: [dgm, hgm]
 ```
-The paper then appears in the "Papers in this post" box at the end of that post, and on the **Papers** page with a link back to the post.
-`topic` must be one of the headings listed at the top of `papers.html`. To add a new heading, add it there too.
+The paper then appears in the "Papers in this post" box at the end of that post.
 
 ## Writing toolbox (copy & paste)
 
@@ -94,8 +93,8 @@ Use the classes `d-box`, `d-box-pink`, `d-box-fixed`, `d-text`, `d-small`, `d-ti
 |---|---|
 | `_posts/` | published posts |
 | `_drafts/` | unpublished drafts |
-| `_data/papers.yml` | the paper shelf |
+| `_data/papers.yml` | paper details used in each post's "Papers in this post" box |
 | `_includes/diagrams/` | SVG diagrams |
 | `assets/css/style.css` | the whole look (theme colour `#e6b5c0` is at the top) |
-| `_config.yml` | title, tagline, homepage link |
+| `_config.yml` | title, tagline, GitHub link (footer) |
 | `LOG.md` | change log of the site itself |

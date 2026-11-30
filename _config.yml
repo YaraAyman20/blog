@@ -8,8 +8,8 @@ lang: en-US
 url: "https://yaraayman20.github.io"
 baseurl: "/blog"
 
-# Link back to my GitHub profile (where the "My blogs" link lives)
-homepage_url: "https://github.com/YaraAyman20"
+# My GitHub profile (linked in the footer)
+github_url: "https://github.com/YaraAyman20"
 
 permalink: /:year/:month/:day/:title/
 markdown: kramdown

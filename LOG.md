@@ -21,3 +21,11 @@ A dated record of changes to the blog: what changed, why, and how it was checked
 
 - **What:** removed the "My Blogs" nav item from the personal homepage (`Yara` repo). Added a "🌸 My blogs" link to the GitHub profile README (`YaraAyman20/YaraAyman20`). The blog's back-link (header button, footer, About page) now points to github.com/YaraAyman20 instead of the homepage.
 - **Why:** Yara wants the blog kept separate from the personal homepage, with the entry point on the GitHub profile.
+
+## 2026-11-30: restyled to a plain reading-notes look
+
+- **What:** the blog list now follows Baochun Li's layout: "My Blog" heading and subtitle, a rule, then each post as a bold serif title, a line with date • year chip • tag chips, and a one-line summary. Fonts changed to Source Serif 4 on a cream background (`#fffdf2`); pink `#e6b5c0` kept for small accents (✿, hover underline, callouts). The header is now the site name on the left and Blog / Tags / About on the right.
+- **Removed:** Papers page (`papers.html`), RSS (`feed.xml` and its link), the "↩ GitHub" header button, and the back-link on the About page. Footer now reads "♡ by Yara Abouelenin · github". Config key `homepage_url` renamed to `github_url`.
+- **Post:** replaced the student analogy with a blacksmith-and-hammer example (hammer = the improver, swords = the agent's results). Analogy callout icon changed 🍰 → 💡.
+- **Why:** Yara asked for a page that looks like Baochun's, with fewer links.
+- **Checked:** `jekyll build` with no errors; headless Chrome screenshots of the list and the post.

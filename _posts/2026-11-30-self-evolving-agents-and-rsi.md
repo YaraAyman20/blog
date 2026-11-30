@@ -50,11 +50,13 @@ The agent improves itself, and it can also improve the mechanism that improves i
 <figcaption>On the left, the improver is locked. On the right, it is part of what gets edited.</figcaption>
 </figure>
 
-> **An everyday picture.** Think of a student preparing for exams.
+> **An everyday picture: a blacksmith and her hammer.**
 >
-> *Kind 1:* the student does practice tests and reviews mistakes, always with the same study method. Grades go up, but only as far as that method allows.
+> *Kind 1:* a blacksmith makes swords with the same hammer every day. With practice and feedback the swords get better, but the hammer never changes, so the swords can only get as good as that hammer allows.
 >
-> *Kind 2:* the student also changes **how** they study: "flashcards aren't working, let me try teaching it to a friend". A better method helps them learn faster, and it also helps them spot the next improvement to the method.
+> *Kind 2:* the blacksmith uses her hammer to forge a **better hammer**. The new hammer makes better swords, and it can also forge an even better hammer. Every new tool helps make the next tool.
+>
+> Here the swords are the agent's results, and the hammer is the improver.
 {: .analogy}
 
 > **One question sorts any paper:** *can the system change the thing that changes it?* If no, it's kind 1. If yes, it's kind 2, the one that is closer to RSI.
