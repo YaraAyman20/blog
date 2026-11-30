@@ -10,3 +10,9 @@ A dated record of changes to the blog: what changed, why, and how it was checked
 - **Homepage:** added a "My Blogs" item to the nav in `Yara/_layouts/default.html`, linking to the blog.
 - **First post:** "Self-evolving agents & RSI: who improves the improver?" covers the two kinds of self-improvement, the Gödel Machine, Promptbreeder, STOP, Gödel Agent, SICA, DGM, HGM, Hyperagents, plus kind-1 examples (Reflexion, ADAS, AlphaEvolve). DGM, HGM, Hyperagents and SICA numbers were checked against arXiv abstracts and listings on 2026-11-30.
 - **Checked:** `jekyll build` with no errors (local Jekyll 4.4.1; GitHub Pages uses 3.x, so no Sass and no extra plugins beyond jekyll-seo-tag). Took headless Chrome screenshots of home, post and papers pages.
+
+## 2026-11-30: blog list page redesigned
+
+- **What:** the front page is now a simple list titled "My Blog". Posts are grouped by year; each row shows title · series · date, and clicking the title opens the post. The intro card and post cards were removed. The nav item "Posts" was renamed "Blog". Added a `series` field to the post front matter and to `TEMPLATE.md`.
+- **Why:** Yara wanted the blog front page to be a list of titles, like Baochun Li's blog (same layout, not the same design).
+- **Checked:** `jekyll build` with no errors; headless Chrome screenshot of the new list page.

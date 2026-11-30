@@ -2,6 +2,7 @@
 title: "Your title here"
 summary: "One or two sentences: what this post explains."
 emoji: "📝"
+series: ""          # optional: groups related posts, shown next to the title on the blog list
 tags: [self-evolving agents]
 papers: []          # keys from _data/papers.yml, e.g. [dgm, hgm]
 # updated: 2026-12-20   # optional: add when you revise the post

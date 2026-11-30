@@ -2,6 +2,7 @@
 title: "Self-evolving agents & RSI: who improves the improver?"
 summary: "Two very different things get called 'self-improvement'. Here's the difference, in plain words, and how the Darwin Gödel Machine and the papers after it fit in."
 emoji: "🌱"
+series: "Self Improvement"
 tags: [self-evolving agents, RSI, reading notes]
 papers: [godel-machine, reflexion, promptbreeder, stop, adas, godel-agent, sica, dgm, alphaevolve, hgm, hyperagents, survey-self-evolving]
 ---

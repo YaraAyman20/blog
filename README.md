@@ -12,7 +12,7 @@ It's a plain Jekyll site. GitHub Pages builds it automatically on every push to 
 ## Writing a new post (the 3-step version)
 
 1. **Copy the template.** Copy `TEMPLATE.md` into `_posts/` and name it `YYYY-MM-DD-short-title.md`, for example `_posts/2026-12-07-memory-in-agents.md`.
-2. **Write.** Fill in the front matter (title, summary, emoji, tags, papers) and write in Markdown.
+2. **Write.** Fill in the front matter (title, summary, emoji, series, tags, papers) and write in Markdown. `series` is the grey label next to the title on the blog list (e.g. "Self Improvement").
 3. **Publish.**
    ```bash
    cd ~/Documents/GitHub/blog

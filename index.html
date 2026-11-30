@@ -1,34 +1,28 @@
 ---
 layout: default
-title: Posts
+title: My Blog
 ---
-<section class="hero">
-  <h1>Hi, I'm Yara <span aria-hidden="true">🌷</span></h1>
-  <p>This is my research notebook. I read papers on AI agents, and here I write them up in plain words: what the idea is, why it matters, and what I still wonder about. It's for anyone curious, and for future me when I forget.</p>
+<section class="blog-head">
+  <h1>My Blog <span aria-hidden="true">🌷</span></h1>
+  <p>Papers and ideas on AI agents, explained simply.</p>
 </section>
 
-{% assign all_tags = site.tags | sort %}
-{% if all_tags.size > 0 %}
-<div class="filter" role="group" aria-label="Filter posts by tag">
-  <button class="chip active" data-tag="all">all</button>
-  {% for t in all_tags %}<button class="chip" data-tag="{{ t[0] | slugify }}">{{ t[0] }}</button>{% endfor %}
-</div>
-{% endif %}
-
-<ul class="post-list">
-  {% for post in site.posts %}
-  {% assign words = post.content | strip_html | number_of_words %}
-  <li class="post-card" data-tags="{% for t in post.tags %}{{ t | slugify }} {% endfor %}">
-    <a href="{{ post.url | relative_url }}">
-      <div class="card-emoji" aria-hidden="true">{{ post.emoji | default: "📝" }}</div>
-      <div class="card-text">
-        <div class="card-meta">{{ post.date | date: "%b %-d, %Y" }} · {{ words | divided_by: 220 | plus: 1 }} min read</div>
-        <h2>{{ post.title }}</h2>
-        {% if post.summary %}<p>{{ post.summary }}</p>{% endif %}
-        <div class="tag-list">{% for t in post.tags %}<span class="tag">{{ t }}</span>{% endfor %}</div>
-      </div>
-    </a>
-  </li>
+<div class="archive">
+  {% assign by_year = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+  {% for year in by_year %}
+  <section class="archive-year">
+    <h2 class="year">{{ year.name }}</h2>
+    <ul class="archive-list">
+      {% for post in year.items %}
+      <li>
+        <a class="archive-row" href="{{ post.url | relative_url }}">
+          <span class="archive-title">{{ post.title }}</span>
+          <span class="archive-series">{{ post.series }}</span>
+          <time class="archive-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d" }}</time>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
   {% endfor %}
-</ul>
-<p class="empty-filter" hidden>No posts with that tag yet.</p>
+</div>
