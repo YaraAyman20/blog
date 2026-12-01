@@ -35,3 +35,8 @@ A dated record of changes to the blog: what changed, why, and how it was checked
 - **What:** restored the earlier look: Fredoka + Nunito fonts, dotted pink background, round flower logo with tagline, pill-shaped menu buttons, dashed pink lines. The blog list keeps Baochun Li's order (title → date • year/tag chips → one-line summary), now styled with pink chips and a pink highlight on hover. Kept from the last change: no Papers page, no RSS, no back-link, footer "♡ by Yara Abouelenin · github", blacksmith analogy, 💡 analogy icon.
 - **Why:** Yara preferred the earlier pink design, with only the list order taken from Baochun's page.
 - **Checked:** `jekyll build` with no errors; headless Chrome screenshot of the list page.
+
+## 2026-11-30: new analogy in the first post
+
+- **What:** replaced the blacksmith-and-hammer analogy with "a little baker and her cookies". The recipe is the agent, the cookies are its results, and her way of fixing the recipe is the improver. Kind 2 = she also improves how she fixes the recipe.
+- **Why:** Yara asked for something cuter that's still easy to explain.
