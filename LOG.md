@@ -67,3 +67,6 @@ A dated record of changes to the blog: what changed, why, and how it was checked
 
 ## 2026-12-01: About page credit
 - **What:** About page now reads "Inspired by my supervisor, Prof. Baochun Li, Professor in the Department of Electrical and Computer Engineering at the University of Toronto", linking to his homepage (iqua.ece.utoronto.ca/bli/). His title is from his official bio page.
+
+## 2026-12-01: About page credit, take 2
+- **What:** Removed the link to Prof. Li's page; now "Professor Baochun Li, from the Department of Electrical and Computer Engineering at the University of Toronto".

@@ -11,5 +11,5 @@ Papers in this area move fast and use a lot of jargon. This notebook is how I ke
 - **say the idea in plain words** before using any technical terms,
 - **write down my open questions**, so I can come back to them.
 
-Inspired by my supervisor, [Prof. Baochun Li](https://iqua.ece.utoronto.ca/bli/), Professor in the Department of Electrical and Computer Engineering at the University of Toronto.
+Inspired by my supervisor, Professor Baochun Li, from the Department of Electrical and Computer Engineering at the University of Toronto.
 
