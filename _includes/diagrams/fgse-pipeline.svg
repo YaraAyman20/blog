@@ -1,0 +1,57 @@
+<svg viewBox="0 0 740 300" role="img" aria-labelledby="fg-title fg-desc" xmlns="http://www.w3.org/2000/svg">
+  <title id="fg-title">How falsification-gated self-evolution decides what to remember</title>
+  <desc id="fg-desc">An experience produces a lesson, written as a testable hypothesis. The lesson is tried on a temporary copy of the agent against similar tasks, tricky tasks and old solved tasks. A gate then commits it to memory, narrows and retests it, or rejects it.</desc>
+  <defs>
+    <marker id="ah-fgse" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" class="d-arrow-head"/>
+    </marker>
+  </defs>
+
+  <!-- Row 1 -->
+  <rect x="20" y="36" width="150" height="66" rx="14" class="d-box"/>
+  <text x="95" y="64" text-anchor="middle" class="d-text">Experience 📓</text>
+  <text x="95" y="86" text-anchor="middle" class="d-small" style="font-size:12.5px">one episode → a lesson</text>
+
+  <path d="M172,69 L206,69" class="d-arrow" marker-end="url(#ah-fgse)"/>
+
+  <rect x="210" y="36" width="180" height="66" rx="14" class="d-box-pink"/>
+  <text x="300" y="64" text-anchor="middle" class="d-text" style="font-size:16px">Lesson = hypothesis 🧪</text>
+  <text x="300" y="86" text-anchor="middle" class="d-small" style="font-size:12.5px">when · what · expect · score</text>
+
+  <path d="M392,69 L416,69" class="d-arrow" marker-end="url(#ah-fgse)"/>
+
+  <rect x="420" y="36" width="300" height="66" rx="14" class="d-box-fixed"/>
+  <text x="570" y="64" text-anchor="middle" class="d-text">Try it on a temporary copy</text>
+  <text x="570" y="86" text-anchor="middle" class="d-small" style="font-size:12.5px">real memory stays untouched</text>
+
+  <!-- Probes -->
+  <path d="M570,104 L570,126" class="d-arrow" marker-end="url(#ah-fgse)"/>
+  <rect x="420" y="130" width="92" height="62" rx="12" class="d-box"/>
+  <text x="466" y="156" text-anchor="middle" class="d-text" style="font-size:15px">8 similar</text>
+  <text x="466" y="177" text-anchor="middle" class="d-small" style="font-size:12.5px">transfers?</text>
+  <rect x="524" y="130" width="92" height="62" rx="12" class="d-box"/>
+  <text x="570" y="156" text-anchor="middle" class="d-text" style="font-size:15px">16 tricky</text>
+  <text x="570" y="177" text-anchor="middle" class="d-small" style="font-size:12.5px">can we break it?</text>
+  <rect x="628" y="130" width="92" height="62" rx="12" class="d-box"/>
+  <text x="674" y="156" text-anchor="middle" class="d-text" style="font-size:15px">16 old wins</text>
+  <text x="674" y="177" text-anchor="middle" class="d-small" style="font-size:12.5px">still solved?</text>
+
+  <!-- Gate -->
+  <path d="M418,166 L404,166" class="d-arrow" marker-end="url(#ah-fgse)"/>
+  <rect x="200" y="132" width="200" height="72" rx="14" class="d-box-pink"/>
+  <text x="300" y="158" text-anchor="middle" class="d-text">The gate ⚖️</text>
+  <text x="300" y="178" text-anchor="middle" class="d-small" style="font-size:12.5px">gain ≥ 3% · fails ≤ 5%</text>
+  <text x="300" y="195" text-anchor="middle" class="d-small" style="font-size:12.5px">damage to old wins ≤ 1%</text>
+
+  <!-- Outcomes -->
+  <path d="M240,206 L110,236" class="d-arrow" marker-end="url(#ah-fgse)"/>
+  <path d="M300,206 L300,236" class="d-arrow" marker-end="url(#ah-fgse)"/>
+  <path d="M360,206 L490,236" class="d-arrow" marker-end="url(#ah-fgse)"/>
+
+  <rect x="20" y="240" width="170" height="46" rx="12" class="d-box"/>
+  <text x="105" y="269" text-anchor="middle" class="d-text" style="font-size:15.5px">✅ commit to memory</text>
+  <rect x="215" y="240" width="170" height="46" rx="12" class="d-box"/>
+  <text x="300" y="269" text-anchor="middle" class="d-text" style="font-size:15.5px">✂️ narrow &amp; retest</text>
+  <rect x="410" y="240" width="170" height="46" rx="12" class="d-box"/>
+  <text x="495" y="269" text-anchor="middle" class="d-text" style="font-size:15.5px">🗑️ reject</text>
+</svg>

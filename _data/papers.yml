@@ -121,3 +121,43 @@ survey-self-evolving:
   url: "https://arxiv.org/abs/2507.21046"
   topic: "Surveys"
   one_line: "A map of the field, organised by what the agent changes, when it changes, and how."
+
+star:
+  short: "STaR"
+  title: "STaR: Bootstrapping Reasoning With Reasoning"
+  authors: "Zelikman, Wu, Mu, Goodman"
+  year: 2022
+  venue: "NeurIPS 2022"
+  url: "https://arxiv.org/abs/2203.14465"
+  topic: "Weights"
+  one_line: "The model writes step-by-step answers, keeps the ones that turn out correct, and fine-tunes on them."
+
+self-rewarding:
+  short: "Self-Rewarding Language Models"
+  title: "Self-Rewarding Language Models"
+  authors: "Yuan et al. (Meta)"
+  year: 2024
+  venue: "ICML 2024"
+  url: "https://arxiv.org/abs/2401.10020"
+  topic: "Weights"
+  one_line: "The model grades its own answers and trains on those grades, so its answering and its grading both improve."
+
+seal:
+  short: "SEAL"
+  title: "Self-Adapting Language Models"
+  authors: "Zweiger et al. (MIT)"
+  year: 2025
+  venue: "NeurIPS 2025"
+  url: "https://arxiv.org/abs/2506.10943"
+  topic: "Weights"
+  one_line: "The model writes its own fine-tuning data and settings ('self-edits'), and learns with RL which self-edits help."
+
+fgse:
+  short: "FGSE (Falsification-Gated Self-Evolution)"
+  title: "When Should Agents Remember? Falsification-Gated Self-Evolution for LLM Agents"
+  authors: "Tang, Gao, Ding, Yao, Zheng, Sheng, Hou"
+  year: 2026
+  venue: "arXiv 2026"
+  url: "https://arxiv.org/abs/2611.14326"
+  topic: "Memory"
+  one_line: "Treats each lesson an agent wants to remember as a hypothesis, tries hard to break it in a temporary copy, and saves it only if it survives."

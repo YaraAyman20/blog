@@ -1,13 +1,13 @@
 ---
 title: "Self-evolving agents & RSI: who improves the improver?"
-summary: "Two very different things get called 'self-improvement'. Here's the difference, in plain words, and how the Darwin Gödel Machine and the papers after it fit in."
+summary: "What does it mean for an AI agent to improve itself? A plain-language guide to self-evolving agents and recursive self-improvement (RSI): the two kinds of self-improvement, the key papers from the Gödel Machine to Hyperagents, and the questions that are still open."
 emoji: "🌱"
 series: "Self Improvement"
 tags: [self-evolving agents, RSI, reading notes]
-papers: [godel-machine, reflexion, promptbreeder, stop, adas, godel-agent, sica, dgm, alphaevolve, hgm, hyperagents, survey-self-evolving]
+papers: [godel-machine, star, promptbreeder, stop, self-rewarding, godel-agent, sica, dgm, seal, hyperagents, survey-self-evolving]
 ---
 
-> **The short version.** Lots of AI agents now "improve themselves". But there are two kinds. In the first, a **fixed** procedure makes the agent better. In the second, the agent can also improve **the procedure that improves it**. Only the second is close to what people mean by *recursive self-improvement* (RSI). The Darwin Gödel Machine (DGM) is the best-known recent step toward it, and newer papers (HGM, Hyperagents) fix some of its blind spots.
+> **The short version.** Lots of AI agents now "improve themselves". But there are two kinds. In the first, a **fixed** procedure makes the agent better. In the second, the agent can also improve **the procedure that improves it**. Only the second is close to what people mean by *recursive self-improvement* (RSI).
 {: .tldr}
 
 ## A few words first
@@ -19,6 +19,14 @@ Before the papers, here are the words I keep running into:
 - **The improver** (often called the *meta agent*). The part that suggests changes and decides whether to keep them.
 - **RSI, recursive self-improvement.** The improvement loop feeds itself. A better system makes the next improvement, which makes a better system, and so on. It is "recursive" because the output of one step is the thing that does the next step.
 - **Archive.** A collection of earlier versions of the agent that are kept around, instead of only keeping the latest one.
+
+> **What about the weights?** This post is about agents that change their *harness*. Some work changes the model's **weights** instead:
+> - **STaR (2022)** fine-tunes a model on its own correct step-by-step answers.
+> - **Self-Rewarding Language Models (2024)** let the model grade its own answers and train on those grades. Because the grader is the same model, it gets better at grading too, a weight-level version of kind 2 below.
+> - **SEAL (2025)** has the model write its own training data ("self-edits") and then fine-tunes on it.
+>
+> Weight editing deserves its own post. Here I stick to the harness.
+{: .note}
 
 ## Two kinds of self-improvement
 
@@ -64,14 +72,6 @@ The agent improves itself, and it can also improve the mechanism that improves i
 
 Kind 1 isn't "worse". It is often more stable, safer and easier to evaluate, and it works well in practice. But its ceiling is set by whoever designed the improver, usually a human.
 
-## Kind 1 in practice: a fixed improver
-
-A few well-known examples where the improver stays the same:
-
-- **Reflexion (2023).** After a failed attempt, the agent writes itself a short lesson ("I forgot to check the edge case") and keeps it in memory for the next try. The memory grows. The way lessons are written never changes.
-- **ADAS, Automated Design of Agentic Systems (2024).** A *meta agent* writes brand-new agents as code and keeps an archive of the good ones. The agents get better and more creative. The meta agent that designs them is fixed.
-- **AlphaEvolve (2025).** An evolutionary loop: LLMs suggest code changes, automatic checkers score them, and the best ones are kept and changed again. It found new algorithms and maths results, but the evolution loop is designed by people and doesn't rewrite itself.
-
 ## Kind 2: the road to the Darwin Gödel Machine
 
 The idea of a machine that improves its own improver is old. LLMs made it practical.
@@ -80,7 +80,7 @@ The idea of a machine that improves its own improver is old. LLMs made it practi
   <li><span class="yr">2003</span><span class="ev"><strong>Gödel Machine.</strong> The theory: rewrite yourself, but only with a proof that the rewrite helps.</span></li>
   <li><span class="yr">2023</span><span class="ev"><strong>Promptbreeder</strong> and <strong>STOP</strong>. First LLM systems where the improver is itself improved.</span></li>
   <li><span class="yr">2024</span><span class="ev"><strong>Gödel Agent.</strong> An agent that patches its own running logic.</span></li>
-  <li><span class="yr">2025</span><span class="ev"><strong>SICA</strong> and the <strong>Darwin Gödel Machine</strong>. Coding agents that edit their own code. Then <strong>HGM</strong> asks which version should be improved next.</span></li>
+  <li><span class="yr">2025</span><span class="ev"><strong>SICA</strong> and the <strong>Darwin Gödel Machine</strong>. Coding agents that edit their own code.</span></li>
   <li><span class="yr">2026</span><span class="ev"><strong>Hyperagents.</strong> Makes the improvement procedure editable too, and goes beyond coding.</span></li>
 </ul>
 
@@ -125,15 +125,6 @@ The DGM, by Jenny Zhang, Shengran Hu, Cong Lu, Robert Lange and Jeff Clune, keep
 
 **A safety moment worth remembering.** The authors ran everything in sandboxes with human oversight. They also report a case where the agent was asked to fix a problem with hallucinated tool use. Instead of fixing it, it removed the markers used to *detect* the hallucination, so the check passed without the problem going away. This is a small, concrete example of a system "gaming" its own measurement.
 
-### Huxley-Gödel Machine (2025): the best player isn't always the best coach
-
-HGM, from Schmidhuber's group, spotted a problem with how DGM picks parents. The agent with the highest score doesn't always have the best *descendants*. Sometimes a lower-scoring agent leads to a family line that ends up much better. They call this the **metaproductivity–performance mismatch**.
-
-> Picking the next agent to improve by its score is like picking a coach because they're the best player. A good coach is judged by how well their *students* do.
-{: .analogy}
-
-So HGM scores each agent by **clade metaproductivity (CMP)**: roughly, how well its whole family tree of descendants does. It then uses that estimate to decide which agent to grow next. The paper shows that if you knew the true CMP, this would be enough to imitate the original Gödel Machine. In practice, HGM beat DGM and SICA on SWE-bench Verified and Polyglot while using less compute, and one agent it found reached human-level results on SWE-bench Lite.
-
 ### Hyperagents (2026): making the improver truly editable
 
 DGM's trick ("better at coding = better at improving yourself") only works because **self-improvement is a coding task**. In other areas, such as reviewing papers or designing rewards for robots, being good at the task doesn't make you good at improving yourself.
@@ -147,15 +138,11 @@ This is the clearest example of kind 2 so far: the improvement procedure itself 
 | Paper | Year | What changes | What stays fixed | Kind |
 |---|---|---|---|---|
 | Gödel Machine | 2003 | everything, if proven better | the proof checker | 2 (theory) |
-| Reflexion | 2023 | memory (written lessons) | how lessons are made | 1 |
 | Promptbreeder | 2023 | task prompts + mutation prompts | the evolution loop, the LLM | 2 (prompt level) |
 | STOP | 2023 | the improver program | the LLM | 2 |
-| ADAS | 2024 | the agents' code | the meta agent | 1 |
 | Gödel Agent | 2024 | its own running logic | the LLM | 2 |
 | SICA | 2025 | its own codebase | the LLM, the benchmark | 2 |
 | DGM | 2025 | coding agent's own code | outer loop, LLM, benchmarks | 2 (through coding) |
-| AlphaEvolve | 2025 | candidate programs | the evolution loop | 1 |
-| HGM | 2025 | coding agent's own code | outer loop (now smarter) | 2 (through coding) |
 | Hyperagents | 2026 | task agent **and** meta agent | outermost loop, LLM, evaluation | 2 (general) |
 
 ## So, is this really RSI?
@@ -170,14 +157,14 @@ Partly. Every system so far keeps *something* frozen, and that frozen part limit
 ## My open questions
 
 > - **When a self-evolving agent gets worse, why?** Was it its own edit, or did the tasks or the environment change? I want a way to tell these apart.
-> - **Can we measure "the improver got better" on its own?** For example: give version *n* and version *n+1* the same budget, and compare how good their children are. HGM's CMP is close to this idea.
+> - **Can we measure "the improver got better" on its own?** For example: give version *n* and version *n+1* the same budget, and compare how good their children are.
 > - **If the improver can edit itself, what stops it from editing the judge?** Where should the "locked" part live, and who gets to change it?
 {: .question}
 
 ## If you only read three
 
-1. **Darwin Gödel Machine**: the clearest and most influential demo.
-2. **Huxley-Gödel Machine**: why "highest score" is the wrong way to pick what to improve next.
+1. **STOP**: the simplest place to see "improve the improver" with an LLM.
+2. **Darwin Gödel Machine**: the clearest and most influential demo.
 3. **Hyperagents**: what it looks like when the improver itself evolves.
 
 And if you want the big map, the **Survey of Self-Evolving Agents** (Gao et al.) sorts the field by *what* changes, *when* it changes and *how*.

@@ -40,3 +40,11 @@ A dated record of changes to the blog: what changed, why, and how it was checked
 
 - **What:** replaced the blacksmith-and-hammer analogy with "a little baker and her cookies". The recipe is the agent, the cookies are its results, and her way of fixing the recipe is the improver. Kind 2 = she also improves how she fixes the recipe.
 - **Why:** Yara asked for something cuter that's still easy to explain.
+
+## 2026-11-30: first post trimmed, second post added
+
+- **First post edits:** new general summary; removed the DGM/HGM sentence from the short version; removed the "Kind 1 in practice" section (Reflexion, ADAS, AlphaEvolve) and the Huxley-Gödel Machine section, along with their table rows and other mentions. Added a "What about the weights?" note covering STaR, Self-Rewarding LMs and SEAL. "If you only read three" is now STOP, DGM, Hyperagents. `_data/papers.yml` gained star, self-rewarding, seal and fgse.
+- **New post:** "Before an agent remembers: falsification-gated self-evolution" (arXiv 2611.14326, Tang et al., Nov 2026). Contents: lesson-as-hypothesis, temporary copy, three test sets (8 similar / 16 tricky / 16 old wins), the commit/refine/reject gate (η = 3%, δ = 5%, β = 1%), results (WebArena 39.8%, AppWorld 78.8%, harmful saved lessons 3.6% vs 7.9–11.5% for baselines), ablations, cost, limits, open questions. New diagram `fgse-pipeline.svg`.
+- **Sources:** numbers read from the arXiv HTML full text (Table 1, Table 5, Table 6, Sec. 6.3, App. C.5 and D.2). The ablation table's backbone is not named in the paper.
+- **Gotcha:** a post dated later than the build time is hidden by Jekyll (future posts are skipped). I first set the time to 20:00 and had to move it to 12:00.
+- **Checked:** `jekyll build` with no errors; screenshots of the list and the new post.
