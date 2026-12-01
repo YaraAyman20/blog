@@ -70,3 +70,6 @@ A dated record of changes to the blog: what changed, why, and how it was checked
 
 ## 2026-12-01: About page credit, take 2
 - **What:** Removed the link to Prof. Li's page; now "Professor Baochun Li, from the Department of Electrical and Computer Engineering at the University of Toronto".
+
+## 2026-12-01: About page credit, take 3
+- **What:** Back to just "Inspired by my supervisor." at Yara's request.
