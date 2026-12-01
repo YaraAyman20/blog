@@ -81,7 +81,7 @@ The idea of a machine that improves its own improver is old. LLMs made it practi
 
 ### The ancestor: the Gödel Machine (2003)
 
-Jürgen Schmidhuber described a program that can rewrite **any** part of itself, including the part that does the rewriting. The rule: it may only make a change once it has a *mathematical proof* that the change will help.
+The Gödel Machine is a program that can rewrite **any** part of itself, including the part that does the rewriting. The rule: it may only make a change once it has a *mathematical proof* that the change will help.
 
 It's a beautiful idea, but in practice almost no useful change can be proven helpful. So the Gödel Machine stayed a thought experiment for about 20 years.
 
@@ -94,7 +94,7 @@ It's a beautiful idea, but in practice almost no useful change can be proven hel
 
 ### The Darwin Gödel Machine (2025)
 
-The DGM, by Jenny Zhang, Shengran Hu, Cong Lu, Robert Lange and Jeff Clune, keeps the Gödel Machine's self-reference and makes two practical changes:
+The DGM keeps the Gödel Machine's self-reference and makes two practical changes:
 
 1. **Test instead of prove ("Gödel" → empirical).** Don't demand a proof. Just try the change and check it on coding benchmarks.
 2. **Keep a family tree ("Darwin").** Don't throw away versions that score lower. Keep them in an archive, because a weak version can be the stepping stone to a great one later.
@@ -124,7 +124,7 @@ The DGM, by Jenny Zhang, Shengran Hu, Cong Lu, Robert Lange and Jeff Clune, keep
 
 DGM's trick ("better at coding = better at improving yourself") only works because **self-improvement is a coding task**. In other areas, such as reviewing papers or designing rewards for robots, being good at the task doesn't make you good at improving yourself.
 
-Hyperagents, also led by Jenny Zhang, fixes this. It puts the **task agent** and the **meta agent** into *one editable program*. The meta agent can rewrite the task agent, and it can also rewrite **itself**. The authors call this *metacognitive self-modification*. Their version, DGM-H, matched DGM on coding and beat the baselines on paper review and robotics reward design.
+Hyperagents fixes this. It puts the **task agent** and the **meta agent** into *one editable program*. The meta agent can rewrite the task agent, and it can also rewrite **itself**. The authors call this *metacognitive self-modification*. Their version, DGM-H, matched DGM on coding and beat the baselines on paper review and robotics reward design.
 
 This is the clearest example of kind 2 so far: the improvement procedure itself is part of what evolves.
 

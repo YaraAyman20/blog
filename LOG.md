@@ -76,3 +76,6 @@ A dated record of changes to the blog: what changed, why, and how it was checked
 
 ## 2026-12-01: RSI post trim
 - **What:** Removed "But its ceiling is set by whoever designed the improver, usually a human." from the kind-1 paragraph.
+
+## 2026-12-01: No author names in post text
+- **What:** Removed author names from the RSI post body (Schmidhuber in the Gödel Machine section; the DGM author list; "also led by Jenny Zhang" in Hyperagents). Kept Karl Popper in the FGSE post (philosopher, not a paper author) and authors in the "Papers in this post" box.
