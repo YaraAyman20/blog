@@ -73,3 +73,6 @@ A dated record of changes to the blog: what changed, why, and how it was checked
 
 ## 2026-12-01: About page credit, take 3
 - **What:** Back to just "Inspired by my supervisor." at Yara's request.
+
+## 2026-12-01: RSI post trim
+- **What:** Removed "But its ceiling is set by whoever designed the improver, usually a human." from the kind-1 paragraph.

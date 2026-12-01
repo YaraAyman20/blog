@@ -65,7 +65,7 @@ The agent improves itself, and it can also improve the mechanism that improves i
 > **One question sorts any paper:** *can the system change the thing that changes it?* If no, it's kind 1. If yes, it's kind 2, the one that is closer to RSI.
 {: .key}
 
-Kind 1 isn't "worse". It is often more stable, safer and easier to evaluate, and it works well in practice. But its ceiling is set by whoever designed the improver, usually a human.
+Kind 1 isn't "worse". It is often more stable, safer and easier to evaluate, and it works well in practice.
 
 ## Kind 2: the road to the Darwin Gödel Machine
 
