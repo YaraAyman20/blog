@@ -327,3 +327,13 @@ figure.diagram figcaption { text-align: center; color: var(--muted); font-size: 
   .entry-title { font-size: 22px; }
 }
 .site-footer .heart { color: var(--rose); }
+
+/* White flowers that burst from the cursor when the title is clicked */
+.petal {
+  position: fixed; z-index: 9999; pointer-events: none; line-height: 1;
+  color: #fff;
+  text-shadow:
+    1px 0 0 var(--pink), -1px 0 0 var(--pink), 0 1px 0 var(--pink), 0 -1px 0 var(--pink),
+    0 0 4px rgba(163, 72, 95, 0.45), 0 2px 6px rgba(163, 72, 95, 0.3);
+  transform: translate(-50%, -50%);
+}

@@ -79,3 +79,8 @@ A dated record of changes to the blog: what changed, why, and how it was checked
 
 ## 2026-12-01: No author names in post text
 - **What:** Removed author names from the RSI post body (Schmidhuber in the Gödel Machine section; the DGM author list; "also led by Jenny Zhang" in Hyperagents). Kept Karl Popper in the FGSE post (philosopher, not a paper author) and authors in the "Papers in this post" box.
+
+## 2026-12-01: Flower burst on title click
+- **What:** Clicking "Yara's Notebook" in the header bursts 14 white ✿ flowers (pink outline) out from the mouse, then goes to the blog home after 0.65s (stays put if already there). The little flower still spins on hover. Code: `assets/js/site.js` (flower burst block) + `.petal` in `style.css`.
+- **Details:** Ctrl/Cmd-click still opens a new tab normally; keyboard Enter bursts from the little flower; skipped for people who turn on "reduce motion".
+- **Tested:** headless Chrome screenshot mid-burst.
