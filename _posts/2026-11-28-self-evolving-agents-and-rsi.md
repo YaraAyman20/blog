@@ -4,7 +4,7 @@ summary: "What does it mean for an AI agent to improve itself? A plain-language 
 emoji: "🌱"
 series: "Self Improvement"
 tags: [self-evolving agents, RSI, reading notes]
-papers: [godel-machine, star, promptbreeder, stop, self-rewarding, godel-agent, sica, dgm, seal, hyperagents, survey-self-evolving]
+papers: [godel-machine, promptbreeder, stop, godel-agent, sica, dgm, seal, hyperagents]
 ---
 
 > **The short version.** Lots of AI agents now "improve themselves". But there are two kinds. In the first, a **fixed** procedure makes the agent better. In the second, the agent can also improve **the procedure that improves it**. Only the second is close to what people mean by *recursive self-improvement* (RSI).
@@ -20,12 +20,7 @@ Before the papers, here are the words I keep running into:
 - **RSI, recursive self-improvement.** The improvement loop feeds itself. A better system makes the next improvement, which makes a better system, and so on. It is "recursive" because the output of one step is the thing that does the next step.
 - **Archive.** A collection of earlier versions of the agent that are kept around, instead of only keeping the latest one.
 
-> **What about the weights?** This post is about agents that change their *harness*. Some work changes the model's **weights** instead:
-> - **STaR (2022)** fine-tunes a model on its own correct step-by-step answers.
-> - **Self-Rewarding Language Models (2024)** let the model grade its own answers and train on those grades. Because the grader is the same model, it gets better at grading too, a weight-level version of kind 2 below.
-> - **SEAL (2025)** has the model write its own training data ("self-edits") and then fine-tunes on it.
->
-> Weight editing deserves its own post. Here I stick to the harness.
+> **What about the weights?** This post is about agents that change their *harness*. Some work changes the model's **weights** instead. For example, **SEAL (2025)** has the model write its own training data ("self-edits"), fine-tune on it, and learn which self-edits actually help. Weight editing deserves its own post. Here I stick to the harness.
 {: .note}
 
 ## Two kinds of self-improvement
@@ -133,18 +128,6 @@ Hyperagents, also led by Jenny Zhang, fixes this. It puts the **task agent** and
 
 This is the clearest example of kind 2 so far: the improvement procedure itself is part of what evolves.
 
-## Where each paper sits
-
-| Paper | Year | What changes | What stays fixed | Kind |
-|---|---|---|---|---|
-| Gödel Machine | 2003 | everything, if proven better | the proof checker | 2 (theory) |
-| Promptbreeder | 2023 | task prompts + mutation prompts | the evolution loop, the LLM | 2 (prompt level) |
-| STOP | 2023 | the improver program | the LLM | 2 |
-| Gödel Agent | 2024 | its own running logic | the LLM | 2 |
-| SICA | 2025 | its own codebase | the LLM, the benchmark | 2 |
-| DGM | 2025 | coding agent's own code | outer loop, LLM, benchmarks | 2 (through coding) |
-| Hyperagents | 2026 | task agent **and** meta agent | outermost loop, LLM, evaluation | 2 (general) |
-
 ## So, is this really RSI?
 
 Partly. Every system so far keeps *something* frozen, and that frozen part limits how far the loop can go. The questions I now ask of any "self-improving" paper:
@@ -160,11 +143,3 @@ Partly. Every system so far keeps *something* frozen, and that frozen part limit
 > - **Can we measure "the improver got better" on its own?** For example: give version *n* and version *n+1* the same budget, and compare how good their children are.
 > - **If the improver can edit itself, what stops it from editing the judge?** Where should the "locked" part live, and who gets to change it?
 {: .question}
-
-## If you only read three
-
-1. **STOP**: the simplest place to see "improve the improver" with an LLM.
-2. **Darwin Gödel Machine**: the clearest and most influential demo.
-3. **Hyperagents**: what it looks like when the improver itself evolves.
-
-And if you want the big map, the **Survey of Self-Evolving Agents** (Gao et al.) sorts the field by *what* changes, *when* it changes and *how*.

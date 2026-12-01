@@ -55,3 +55,7 @@ A dated record of changes to the blog: what changed, why, and how it was checked
 - **Tables:** the pink header row and the rounded box didn't line up, because the table used `display:block`, which shrinks the header to the content while the box stays full width. Each table now sits inside a `.table-wrap` box (added by `site.js`), and the table itself is a normal full-width table.
 - **FGSE post:** the "My open questions" section is wrapped in `{% comment %}…{% endcomment %}`. It's hidden on the page but kept in the file; delete those two lines to show it again.
 - **Checked:** clean `jekyll build`; screenshots of the list (Nov 28 date) and the FGSE tables.
+
+## 2026-11-30: Trim RSI post
+- **What:** In "Self-evolving agents & RSI", shortened the "What about the weights?" note to one example (SEAL); removed the "Where each paper sits" table and the "If you only read three" section. Dropped star, self-rewarding and survey-self-evolving from the post's `papers:` list since they're no longer mentioned.
+- **Why:** Yara asked for a leaner post.
