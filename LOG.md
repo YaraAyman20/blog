@@ -84,3 +84,7 @@ A dated record of changes to the blog: what changed, why, and how it was checked
 - **What:** Clicking "Yara's Notebook" in the header bursts 14 white ✿ flowers (pink outline) out from the mouse, then goes to the blog home after 0.65s (stays put if already there). The little flower still spins on hover. Code: `assets/js/site.js` (flower burst block) + `.petal` in `style.css`.
 - **Details:** Ctrl/Cmd-click still opens a new tab normally; keyboard Enter bursts from the little flower; skipped for people who turn on "reduce motion".
 - **Tested:** headless Chrome screenshot mid-burst.
+
+## 2026-12-01: Diagram: scores arrow in kind 2
+- **What:** Added the "scores" arrow (agent → improver) on the kind-2 side of `two-kinds.svg`, matching kind 1. The kind-2 box got a bit taller to fit both arrows; updated the screen-reader description.
+- **Why:** In kind 2 the improver also uses the agent's scores to decide what to keep (e.g. DGM, Hyperagents).

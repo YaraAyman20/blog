@@ -1,6 +1,6 @@
 <svg viewBox="0 0 740 310" role="img" aria-labelledby="tk-title tk-desc" xmlns="http://www.w3.org/2000/svg">
   <title id="tk-title">Two kinds of self-improvement</title>
-  <desc id="tk-desc">Left: a locked improver edits the agent and gets scores back; only the agent changes. Right: the improver and agent are one editable program; the improver edits the agent and also edits itself.</desc>
+  <desc id="tk-desc">Left: a locked improver edits the agent and gets scores back; only the agent changes. Right: the improver and agent are one editable program; the improver edits the agent, gets scores back, and also edits itself.</desc>
   <defs>
     <marker id="ah-two-kinds" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M0,0 L10,5 L0,10 z" class="d-arrow-head"/>
@@ -30,18 +30,20 @@
 
   <!-- Right: kind 2 -->
   <text x="560" y="30" text-anchor="middle" class="d-title">Kind 2 · the improver gets better</text>
-  <rect x="410" y="58" width="300" height="164" rx="16" class="d-box-pink"/>
+  <rect x="410" y="58" width="300" height="176" rx="16" class="d-box-pink"/>
   <text x="550" y="80" text-anchor="middle" class="d-small">one editable program</text>
 
-  <rect x="435" y="92" width="230" height="46" rx="12" class="d-box"/>
-  <text x="550" y="121" text-anchor="middle" class="d-text">Improver ✨</text>
-  <path d="M665,104 C722,94 722,138 669,128" class="d-arrow" marker-end="url(#ah-two-kinds)"/>
+  <rect x="435" y="90" width="230" height="46" rx="12" class="d-box"/>
+  <text x="550" y="119" text-anchor="middle" class="d-text">Improver ✨</text>
+  <path d="M665,102 C722,92 722,136 669,126" class="d-arrow" marker-end="url(#ah-two-kinds)"/>
 
-  <path d="M550,140 L550,160" class="d-arrow" marker-end="url(#ah-two-kinds)"/>
-  <text x="560" y="155" class="d-small">edits</text>
+  <path d="M475,138 L475,172" class="d-arrow" marker-end="url(#ah-two-kinds)"/>
+  <text x="485" y="160" class="d-small">edits</text>
+  <path d="M625,176 L625,142" class="d-arrow" marker-end="url(#ah-two-kinds)"/>
+  <text x="615" y="160" text-anchor="end" class="d-small">scores</text>
 
-  <rect x="435" y="164" width="230" height="46" rx="12" class="d-box"/>
-  <text x="550" y="193" text-anchor="middle" class="d-text">Agent 🌱</text>
+  <rect x="435" y="178" width="230" height="46" rx="12" class="d-box"/>
+  <text x="550" y="207" text-anchor="middle" class="d-text">Agent 🌱</text>
 
   <text x="560" y="268" text-anchor="middle" class="d-text">the improver edits itself too ↻</text>
   <text x="560" y="290" text-anchor="middle" class="d-small">better improver → better edits next round</text>
