@@ -190,8 +190,8 @@ pre code { background: none; border: none; padding: 0; font-size: 14.5px; }
 blockquote { margin: 1.5em 0; padding: 4px 22px; border-left: 4px solid var(--pink); color: var(--muted); }
 
 /* Tables */
-.table-wrap, .post-body table { width: 100%; }
-.post-body table { border-collapse: separate; border-spacing: 0; margin: 1.5em 0; font-size: 15.5px; line-height: 1.5; background: var(--card); border: 2px solid var(--line); border-radius: 14px; overflow: hidden; display: block; overflow-x: auto; }
+.table-wrap { margin: 1.5em 0; background: var(--card); border: 2px solid var(--line); border-radius: 14px; overflow-x: auto; }
+.post-body table { display: table; width: 100%; border-collapse: collapse; margin: 0; font-size: 15.5px; line-height: 1.5; }
 .post-body th { background: var(--pink-soft); text-align: left; font-family: var(--font-head); font-weight: 600; }
 .post-body th, .post-body td { padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
 .post-body tr:last-child td { border-bottom: none; }

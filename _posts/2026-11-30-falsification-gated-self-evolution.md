@@ -11,7 +11,7 @@ papers: [fgse]
 > **The short version.** Many self-evolving agents learn a lesson from one task and save it straight into memory. The paper *When Should Agents Remember?* argues this is risky: a lesson that helped once can overgeneralize, break skills the agent already had, or pile up as stale memory. Their method, **FGSE (Falsification-Gated Self-Evolution)**, treats each lesson as a **hypothesis**. It tests the lesson on a temporary copy of the agent, actively tries to **break** it, and only saves it if it survives.
 {: .tldr}
 
-This post builds on [Self-evolving agents & RSI]({% post_url 2026-11-30-self-evolving-agents-and-rsi %}). There I asked *who improves the improver*. Here the question is smaller but very practical: **which improvements should an agent keep?**
+This post builds on [Self-evolving agents & RSI]({% post_url 2026-11-28-self-evolving-agents-and-rsi %}). There I asked *who improves the improver*. Here the question is smaller but very practical: **which improvements should an agent keep?**
 
 ## A few words first
 
@@ -119,7 +119,7 @@ They tested on web tasks (WebArena), app tasks (AppWorld), customer-service tool
 
 ## Where it fits
 
-Using the two kinds from the [first post]({% post_url 2026-11-30-self-evolving-agents-and-rsi %}), FGSE is **kind 1**: the gate and its thresholds are fixed, and what changes is the agent's memory and small policy patches. But it tackles a problem that every self-evolving agent has, kind 1 or kind 2: **deciding which self-changes to trust.**
+Using the two kinds from the [first post]({% post_url 2026-11-28-self-evolving-agents-and-rsi %}), FGSE is **kind 1**: the gate and its thresholds are fixed, and what changes is the agent's memory and small policy patches. But it tackles a problem that every self-evolving agent has, kind 1 or kind 2: **deciding which self-changes to trust.**
 
 In the earlier post, DGM keeps a new agent in its archive as long as it still runs, and lets benchmark scores guide which agents to build on. FGSE asks for more before a change is kept: a change has to help **and** survive tests built to break it **and** leave old wins intact. It's a bit like the difference between "it passed the tests I happened to run" and "I tried to break it and couldn't".
 
@@ -130,9 +130,11 @@ In the earlier post, DGM keeps a new agent in its archive as long as it still ru
 - **Some areas stay hard.** Their diagnostics show SWE-bench (fixing real code repositories) remains prone to regressions, because code changes depend heavily on context.
 - **Tools are fixed.** The lessons change how the agent uses tools, not the tools themselves.
 
+{% comment %}
 ## My open questions
 
 > - **Who tests the tester?** The gate is fixed. Could a kind-2 agent improve its own gate safely, or is the gate exactly the part that should stay locked?
 > - **Drift over time.** The post-commit monitoring removes lessons that start failing. Could the same signal tell us *when the environment has changed*, rather than the lesson being bad?
 > - **Without a verifier.** In open-ended tasks with no automatic checker, what's the cheapest stand-in that still beats "ask an LLM if it's a good lesson"?
 {: .question}
+{% endcomment %}

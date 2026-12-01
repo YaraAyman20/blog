@@ -48,3 +48,10 @@ A dated record of changes to the blog: what changed, why, and how it was checked
 - **Sources:** numbers read from the arXiv HTML full text (Table 1, Table 5, Table 6, Sec. 6.3, App. C.5 and D.2). The ablation table's backbone is not named in the paper.
 - **Gotcha:** a post dated later than the build time is hidden by Jekyll (future posts are skipped). I first set the time to 20:00 and had to move it to 12:00.
 - **Checked:** `jekyll build` with no errors; screenshots of the list and the new post.
+
+## 2026-11-30: date fix, table fix, questions hidden
+
+- **Date:** "Self-evolving agents & RSI" moved to Saturday, Nov 28, 2026 (file renamed to `2026-11-28-…`). Its URL is now `/2026/11/28/self-evolving-agents-and-rsi/`, and the link to it in the FGSE post was updated.
+- **Tables:** the pink header row and the rounded box didn't line up, because the table used `display:block`, which shrinks the header to the content while the box stays full width. Each table now sits inside a `.table-wrap` box (added by `site.js`), and the table itself is a normal full-width table.
+- **FGSE post:** the "My open questions" section is wrapped in `{% comment %}…{% endcomment %}`. It's hidden on the page but kept in the file; delete those two lines to show it again.
+- **Checked:** clean `jekyll build`; screenshots of the list (Nov 28 date) and the FGSE tables.

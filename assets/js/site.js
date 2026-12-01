@@ -1,5 +1,14 @@
 // Small helpers: table of contents, tag filter, back-to-top button.
 (function () {
+  // ---- Wrap tables so they get the rounded box and scroll on small screens ----
+  document.querySelectorAll(".post-body table").forEach(function (t) {
+    if (t.parentElement.classList.contains("table-wrap")) return;
+    var wrap = document.createElement("div");
+    wrap.className = "table-wrap";
+    t.parentNode.insertBefore(wrap, t);
+    wrap.appendChild(t);
+  });
+
   // ---- Table of contents (built from the post's h2 / h3 headings) ----
   var tocList = document.getElementById("toc-list");
   var body = document.querySelector(".post-body");
