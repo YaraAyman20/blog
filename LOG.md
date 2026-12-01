@@ -64,3 +64,6 @@ A dated record of changes to the blog: what changed, why, and how it was checked
 - **What:** Commit f0f02db re-added the old `2026-11-30-self-evolving-agents-and-rsi.md` (an older copy whose only change was the summary). Moved that summary edit into `2026-11-28-...` and deleted the duplicate.
 - **Why:** The blog list showed the post twice (Nov 30 and Nov 28).
 - **Tip:** The post's file is now `_posts/2026-11-28-self-evolving-agents-and-rsi.md`. Pull before editing so an old copy doesn't come back.
+
+## 2026-12-01: About page credit
+- **What:** About page now reads "Inspired by my supervisor, Prof. Baochun Li, Professor in the Department of Electrical and Computer Engineering at the University of Toronto", linking to his homepage (iqua.ece.utoronto.ca/bli/). His title is from his official bio page.
