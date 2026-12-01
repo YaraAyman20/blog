@@ -1,6 +1,6 @@
 ---
 title: "Self-evolving agents & RSI: who improves the improver?"
-summary: "What does it mean for an AI agent to improve itself? A plain-language guide to self-evolving agents and recursive self-improvement (RSI): the two kinds of self-improvement."
+summary: "What does it mean for an AI agent to improve itself? A guide to self-evolving agents and recursive self-improvement (RSI): the two kinds of self-improvement."
 emoji: "🌱"
 series: "Self Improvement"
 tags: [self-evolving agents, RSI, reading notes]

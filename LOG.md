@@ -59,3 +59,8 @@ A dated record of changes to the blog: what changed, why, and how it was checked
 ## 2026-11-30: Trim RSI post
 - **What:** In "Self-evolving agents & RSI", shortened the "What about the weights?" note to one example (SEAL); removed the "Where each paper sits" table and the "If you only read three" section. Dropped star, self-rewarding and survey-self-evolving from the post's `papers:` list since they're no longer mentioned.
 - **Why:** Yara asked for a leaner post.
+
+## 2026-11-30: Remove duplicate RSI post
+- **What:** Commit f0f02db re-added the old `2026-11-30-self-evolving-agents-and-rsi.md` (an older copy whose only change was the summary). Moved that summary edit into `2026-11-28-...` and deleted the duplicate.
+- **Why:** The blog list showed the post twice (Nov 30 and Nov 28).
+- **Tip:** The post's file is now `_posts/2026-11-28-self-evolving-agents-and-rsi.md`. Pull before editing so an old copy doesn't come back.
