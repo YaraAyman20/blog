@@ -29,3 +29,9 @@ A dated record of changes to the blog: what changed, why, and how it was checked
 - **Post:** replaced the student analogy with a blacksmith-and-hammer example (hammer = the improver, swords = the agent's results). Analogy callout icon changed 🍰 → 💡.
 - **Why:** Yara asked for a page that looks like Baochun's, with fewer links.
 - **Checked:** `jekyll build` with no errors; headless Chrome screenshots of the list and the post.
+
+## 2026-11-30: back to the pink design, keeping the list order
+
+- **What:** restored the earlier look: Fredoka + Nunito fonts, dotted pink background, round flower logo with tagline, pill-shaped menu buttons, dashed pink lines. The blog list keeps Baochun Li's order (title → date • year/tag chips → one-line summary), now styled with pink chips and a pink highlight on hover. Kept from the last change: no Papers page, no RSS, no back-link, footer "♡ by Yara Abouelenin · github", blacksmith analogy, 💡 analogy icon.
+- **Why:** Yara preferred the earlier pink design, with only the list order taken from Baochun's page.
+- **Checked:** `jekyll build` with no errors; headless Chrome screenshot of the list page.

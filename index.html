@@ -14,8 +14,8 @@ title: My Blog
     <div class="entry-meta">
       <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
       <span class="bullet" aria-hidden="true">•</span>
-      <span class="pill">{{ post.date | date: "%Y" }}</span>
-      {% for t in post.tags %}<a class="pill" href="{{ '/tags/' | relative_url }}#{{ t | slugify }}">{{ t }}</a>{% endfor %}
+      <span class="tag">{{ post.date | date: "%Y" }}</span>
+      {% for t in post.tags %}<a class="tag" href="{{ '/tags/' | relative_url }}#{{ t | slugify }}">{{ t }}</a>{% endfor %}
     </div>
     {% if post.summary %}<p class="entry-summary">{{ post.summary }}</p>{% endif %}
   </li>
